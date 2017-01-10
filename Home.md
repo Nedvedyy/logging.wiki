@@ -13,10 +13,6 @@ Explanation: these gems are needed for token generation.
 ## setup .travis.yml file located in the module root directory and paste
 For npm version 2+ your api_key can be found in your ~/.npmrc file
 <br>$ travis setup npm --force
- 
-## All is left now is to commit and push changes to GitHub.
-
-git add .travis.yml && git commit -m "Travis auto publish config" && git push
 
 
 ## Push based on the tag.
