@@ -36,12 +36,12 @@ Example: travis encrypt –add -r microapps/Nodify-Shopify –org
 As a result, we get configured .travis.yml file that looks like
 
 
-``language: node_js``
-``deploy:``
-  ``api_key:``
-  ``secure: "Tu6kQZjikHQnoIgHoFag+237O9oJ2SwZEljbeYXY1Vb5l89C+V8rdA5kNGv5Vpis94="``
-  ``email: youremail@example.com``
-  ``provider: npm``
+> language: node_js
+>   deploy:
+>   api_key:
+>   secure: "Tu6kQZjikHQnoIgHoFag+237O9oJ2SwZEljbeYXY1Vb5l89C+V8rdA5kNGv5Vpis94="
+>   email: youremail@example.com
+>   provider: npm
 
  
 ## All is left now is to commit and push changes to GitHub.
