@@ -12,7 +12,7 @@ Explanation: these gems are needed for token generation.
 
 ## Open .travis.yml file located in the module root directory and paste
  language: node_js
- deploy:
+&nbsp;&nbsp;deploy:
  api_key:
  email: your@emailhere.com
  provider: npm
@@ -31,16 +31,17 @@ Explanation: To be able to publish module by Travis CI, npm authentication token
 Now encrypt this token with Travis gem. You will be prompted to insert previously copied npmjs token.
 
 travis encrypt --add -r Your-user-or-organization-name/Your-repo-name —org
+
 Example: travis encrypt –add -r microapps/Nodify-Shopify –org
 
 As a result, we get configured .travis.yml file that looks like
 
 language: node_js
-&nbsp;&nbsp;<br>deploy:
-&nbsp;&nbsp;<br>api_key:
-&nbsp;&nbsp;<br>secure: "Tu6kQZjikHQnoIgHoFag+237O9oJ2SwZEljbeYXY1Vb5l89C+V8rdA5kNGv5Vpis94="
-&nbsp;&nbsp;<br>email: youremail@example.com
-&nbsp;&nbsp;<br>provider: npm
+<br>&nbsp;&nbsp;deploy:
+<br>&nbsp;&nbsp;api_key:
+<br>&nbsp;&nbsp;secure: "Tu6kQZjikHQnoIgHoFag+237O9oJ2SwZEljbeYXY1Vb5l89C+V8rdA5kNGv5Vpis94="
+<br>&nbsp;&nbsp;email: youremail@example.com
+<br>&nbsp;&nbsp;provider: npm
  
 ## All is left now is to commit and push changes to GitHub.
 
