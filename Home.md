@@ -21,5 +21,5 @@ git add .travis.yml && git commit -m "Travis auto publish config" && git push
 
 ## Push based on the tag.
 
-git tag prod
-git push origin prod
+* git tag prod
+* git push origin prod
