@@ -11,11 +11,12 @@ gem install travis
 Explanation: these gems are needed for token generation.
 
 ## Open .travis.yml file located in the module root directory and paste
- language: node_js
-&nbsp;&nbsp;deploy:
- api_key:
- email: your@emailhere.com
- provider: npm
+language: node_js
+<br>&nbsp;&nbsp;deploy:
+<br>&nbsp;&nbsp;api_key:
+<br>&nbsp;&nbsp;email: your@emailhere.com
+<br>&nbsp;&nbsp;provider: npm
+
 Explanation: this part in Travis CI configuration enables auto publishing to npm.
 
 ## Login to your npm account via Terminal
